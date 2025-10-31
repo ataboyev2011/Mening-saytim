@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Ataboyev</title>
+    <link rel="stylesheet" href="./xumoyun.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header id="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="circle">A</span>
+                <span class="site-title">Xumoyun</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">Men haqimda</a></li>
+                    <li><a href="#projects">Loyihalar</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h1>
+                <span class="wave"></span> Salom, men <span class="highlight">Xumoyun</span>!
+            </h1>
+            <p class="subtitle">Frontend Dasturchi & Web Dizayner</p>
+            <a href="#contact" class="btn">Menga yozing</a>
+            <div class="social">
+                <a href="https://t.me/ataboyev2011" title="Telegram" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="mailto:ataboyev2011@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/ataboyev2011" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <div class="container">
+            <h2>Men haqimda</h2>
+            <div class="about-grid">
+                <img src="https://avatars.githubusercontent.com/u/80319576?v=4" alt="Ataboyev" class="profile-pic" />
+                <div>
+                    <p>
+                        Men zamonaviy web-saytlar va ilovalar yarataman. HTML, CSS, JavaScript, React va boshqa texnologiyalarda tajribam bor. Yangi loyihalarda innovatsion dizayn va funksionallikni birlashtirishni yaxshi ko‘raman.
+                    </p>
+                    <ul class="skills">
+                        <li><i class="fab fa-html5"></i> HTML5</li>
+                        <li><i class="fab fa-css3-alt"></i> CSS3</li>
+                        <li><i class="fab fa-js"></i> JavaScript</li>
+                        <li><i class="fab fa-react"></i> React</li>
+                        <li><i class="fab fa-figma"></i> Figma</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <div class="container">
+            <h2>Loyihalar</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <i class="fas fa-id-card"></i>
+                    <h3>Portfolio Veb-sayti</h3>
+                    <p>Shaxsiy brending uchun zamonaviy portfolio sahifasi.</p>
+                    <a href="#" class="project-btn">Demo</a>
+                </div>
+                <div class="project-card">
+                    <i class="fas fa-blog"></i>
+                    <h3>Blog Platformasi</h3>
+                    <p>Oson boshqariladigan va chiroyli blog platformasi.</p>
+                    <a href="#" class="project-btn">Demo</a>
+                </div>
+                <div class="project-card">
+                    <i class="fas fa-store"></i>
+                    <h3>Onlayn Do‘kon</h3>
+                    <p>Mahsulotlar sotish uchun qulay va tezkor onlayn do‘kon.</p>
+                    <a href="#" class="project-btn">Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <h2>Aloqa</h2>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="email" placeholder="Email manzilingiz" required>
+                <textarea placeholder="Xabaringiz" required></textarea>
+                <button type="submit"><i class="fas fa-paper-plane"></i> Yuborish</button>
+            </form>
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> Telefon: <a href="tel:+998901234567">+998 88 081 49 59</a></p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Ataboyev. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+    <script>
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if(window.scrollY > 20){
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e){
+            e.preventDefault();
+            alert("Xabaringiz yuborildi! Tez orada javob beraman.");
+            this.reset();
+        });
+    </script>
+</body>
+</html>
